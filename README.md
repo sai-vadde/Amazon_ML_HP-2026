@@ -96,3 +96,5 @@ Thanks to **Pavan Lamani** for building an independent model in Colab. It served
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
+
+By Hrushikesh Vadde and team · [LinkedIn](https://www.linkedin.com/in/vadde-sai-hrushikesh/)
